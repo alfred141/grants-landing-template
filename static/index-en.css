@@ -194,14 +194,10 @@ img {
   top: 14%;
 }
 .section-why {
-  background: #fff url("img/cofacts-db-bg.jpg") bottom left no-repeat;
-}
-.section-why p {
-  background: rgba(255,255,255,0.8);
+  background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), #fff url("img/cofacts-db-bg.jpg") bottom left no-repeat;
 }
 .section-why .text-center {
   text-align: center;
-  background: none;
 }
 .section-traction {
   color: #fff;

@@ -179,12 +179,10 @@ img
     top: 14%
 
 .section-why
-  background: #fff url(img/cofacts-db-bg.jpg) bottom left no-repeat
-  p
-    background: rgba(255, 255, 255, .8)
+  // The picture is of text: fade it, or it mixes with the text on top.
+  background: linear-gradient(rgba(255, 255, 255, .8), rgba(255, 255, 255, .8)), #fff url(img/cofacts-db-bg.jpg) bottom left no-repeat
   .text-center
     text-align: center
-    background: none
 
 .section-traction
   color: #fff
