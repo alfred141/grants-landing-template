@@ -1,19 +1,20 @@
 //- module
-.section.section-footer.bg-dark.text-light: .inner
-  .row
-    .col-12.col-md-8
-      .row
-        .col-6.col-md-4
-          label Cofacts
-          .item: a(href="https://bit.ly/cofacts-quickstart") Program Introduction
-          .item: a(href="https://grants.g0v.tw/projects/588fa7b382223f001e022944") Original Program
-          .item: a(href="https://github.com/cofacts") Source code
-          .item: a(href="https://www.facebook.com/groups/cofacts/") Facebook Club
-          .item: a(href="mailto:cofacts@googlegroups.com") Contact
-        .col-6.col-md-4
-          label Notices
-          .item: a(href="https://beta.hackfoldr.org/cofacts/https%253A%252F%252Fhackmd.io%252Fs%252FryE0G6rxG") Cofacts Copyrights
-
-    .col-12.col-md-4.text-center
-      img(src="/static/img/g0v-bg-dark.svg",style="width:100px")
+footer.section.section-footer: .inner
+  .footer-links
+    div
+      h2 Cofacts
+      ul
+        li: a(href="https://en.cofacts.tw/about") About
+        li: a(href="https://web.archive.org/web/20260410205736/https://grants.g0v.tw/projects/588fa7b382223f001e022944") Original proposal (in Chinese)
+        li: a(href="https://github.com/cofacts") Source code
+        li: a(href="https://www.facebook.com/groups/cofacts/") Facebook group
+        li: a(href="mailto:cofacts@googlegroups.com") Contact
+    div
+      h2 Notices
+      ul
+        li: a(href="https://en.cofacts.tw/terms") User agreement
+        li: a(href="https://github.com/cofacts/opendata") Open data and license
+  .g0v
+    a(href="https://g0v.tw/")
+      img(src="img/g0v-bg-dark.svg" width="100" alt="")
       div powered by g0v

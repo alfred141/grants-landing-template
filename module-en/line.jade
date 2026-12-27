@@ -1,12 +1,21 @@
 //- module
-.section.bg-warning.section-line: .inner
+section.section.section-line: .inner
   .content
-    h4 Follow our LINE@, and send any suspected hoax, scam, rumor, or urban legend to verify its truth.
-    .sep.light-dark.gap-sm
-    p Search by ID “@cofacts” or scan our QR Code to follow our Cofacts LINE@ account, forward any possible hoax, scam, rumor, or urban legend sources to it, then our chatbot will help you check the credibility of the source!
-    p: a(href="https://hackmd.io/s/Bk06LhrxG" target="_blank"): small TUTORIAL #[i.fa.fa-arrow-right]
-    p: img(src="/static/img/qr-code.png")
+    h2 Follow us on LINE, and send any suspected hoax, scam, rumor or urban legend to check it.
+    hr.sep
+    p Search for the ID “@cofacts” or scan the QR code to add Cofacts as a friend on LINE. Forward any suspicious message to it, and the chatbot will help you check whether it is credible.
+    p: a(href="https://en.cofacts.tw/tutorial") Tutorial →
+    p: a(href="https://line.me/R/ti/p/@cofacts"): img(src="img/qr-code.png" width="180" height="180" alt="QR code to add Cofacts as a friend on LINE")
 
   .phone-container
     .phone-img
-      video(poster="/static/img/recording-still.gif" src="/static/img/recording.mp4" autoplay loop muted)
+      video#demo(poster="img/recording-still.gif" src="img/recording.mp4" autoplay loop muted playsinline aria-label="Demo: forwarding a suspicious message to Cofacts on LINE and getting a fact-check reply")
+
+script.
+  // Hold the demo still for people who ask their system for less motion.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var demo = document.getElementById('demo');
+    demo.autoplay = false;
+    demo.controls = true;
+    demo.pause();
+  }

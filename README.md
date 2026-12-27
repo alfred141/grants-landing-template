@@ -1,8 +1,10 @@
-# Cofacts' Temporary landing page
+# Cofacts' 2018 landing page
 
-1. Modify jade templates
-2. Build & preview with `npm start`. View `localhost:9999/static/index-zh.html` or `localhost:9999/static/index-en.html`
-3. Copy compiled files in `static` into `rumors-site`'s `static` folder (using `npm run landing` in rumors-site repo)
+This was the front page of cofacts.g0v.tw in 2018. The site is now https://cofacts.tw, whose code is not here.
+
+`static/` holds the whole page: plain HTML, CSS and images, with nothing loaded from other sites and relative paths only, so any static host can serve it. Open `static/index-zh.html` or `static/index-en.html` in a browser to see it.
+
+To change it, edit the `.jade` and `.styl` files, not `static/*.html` and `static/*.css`, and compile them again with `npm start`. Shared styles are in `basic.styl`. The figures in `module-*/traction.jade` are written by hand, with their source and date.
 
 # g0v grants landing template
 

@@ -1,19 +1,20 @@
 //- module
-.section.section-footer.bg-dark.text-light: .inner
-  .row
-    .col-12.col-md-8
-      .row
-        .col-6.col-md-4
-          label Cofacts 真的假的
-          .item: a(href="https://beta.hackfoldr.org/cofacts") 專案介紹
-          .item: a(href="https://grants.g0v.tw/projects/588fa7b382223f001e022944") 原始提案
-          .item: a(href="https://github.com/cofacts") Source code
-          .item: a(href="https://www.facebook.com/groups/cofacts/") FB 社團
-          .item: a(href="mailto:cofacts@googlegroups.com") 聯絡窗口
-        .col-6.col-md-4
-          label 注意事項
-          .item: a(href="https://beta.hackfoldr.org/cofacts/https%253A%252F%252Fhackmd.io%252Fs%252FryE0G6rxG") 成果授權
-
-    .col-12.col-md-4.text-center
-      img(src="/static/img/g0v-bg-dark.svg",style="width:100px")
+footer.section.section-footer: .inner
+  .footer-links
+    div
+      h2 Cofacts 真的假的
+      ul
+        li: a(href="https://cofacts.tw/about") 專案介紹
+        li: a(href="https://web.archive.org/web/20260410205736/https://grants.g0v.tw/projects/588fa7b382223f001e022944") 原始提案
+        li: a(href="https://github.com/cofacts") 原始碼
+        li: a(href="https://www.facebook.com/groups/cofacts/") FB 社團
+        li: a(href="mailto:cofacts@googlegroups.com") 聯絡窗口
+    div
+      h2 注意事項
+      ul
+        li: a(href="https://cofacts.tw/terms") 使用者條款
+        li: a(href="https://github.com/cofacts/opendata") 開放資料與授權
+  .g0v
+    a(href="https://g0v.tw/")
+      img(src="img/g0v-bg-dark.svg" width="100" alt="")
       div powered by g0v

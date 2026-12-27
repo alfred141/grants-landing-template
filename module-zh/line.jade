@@ -1,12 +1,21 @@
 //- module
-.section.bg-warning.section-line: .inner
+section.section.section-line: .inner
   .content
-    h4 開 LINE 加好友，謠言隨手查!
-    .sep.light-dark.gap-sm
-    p id 搜尋 @cofacts 或是掃描 QR Code 成為真的假的 Cofacts 的 LINE 好友後，轉傳可疑的謠言訊息給他，就可以讓機器人幫你查謠言囉！
-    p: a(href="https://hackmd.io/s/Bk06LhrxG" target="_blank"): small 使用教學 #[i.fa.fa-arrow-right]
-    p: img(src="/static/img/qr-code.png")
+    h2 開 LINE 加好友，謠言隨手查！
+    hr.sep
+    p 在 LINE 搜尋 ID「@cofacts」，或是掃描 QR Code，成為「Cofacts 真的假的」的 LINE 好友後，把可疑的謠言訊息轉傳給它，就可以讓機器人幫你查謠言囉！
+    p: a(href="https://cofacts.tw/tutorial") 使用教學 →
+    p: a(href="https://line.me/R/ti/p/@cofacts"): img(src="img/qr-code.png" width="180" height="180" alt="加入 Cofacts LINE 好友的 QR Code")
 
   .phone-container
     .phone-img
-      video(poster="/static/img/recording-still.gif" src="/static/img/recording.mp4" autoplay loop muted)
+      video#demo(poster="img/recording-still.gif" src="img/recording.mp4" autoplay loop muted playsinline aria-label="示範影片：在 LINE 把可疑訊息轉傳給 Cofacts，收到查核回應")
+
+script.
+  // Hold the demo still for people who ask their system for less motion.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var demo = document.getElementById('demo');
+    demo.autoplay = false;
+    demo.controls = true;
+    demo.pause();
+  }

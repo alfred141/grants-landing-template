@@ -1,11 +1,10 @@
 //- module
-.jumbotron.text-light
-  .text-center
-    h1.mb-2 你知道你<span id="short-name">媽</span>在<em class="emphasis">轉傳謠言</em>嗎？
-    div(style="border-bottom:1px solid rgba(255,255,255,0.3);margin:20px")
+header.jumbotron
+  .jumbotron-text
+    h1 你知道你<span id="short-name">媽</span>在<em class="emphasis">轉傳謠言</em>嗎？
+    hr.sep
     p 現在就加入 LINE bot 與 Cofacts 編輯<br>地方的<span id="long-name">媽媽</span>需要你來闢謠！
-    br
-    a.btn.btn-danger.btn-lg(style="width:280px" href="/articles") 立刻開始闢謠
+    a.btn.btn-danger(href="https://cofacts.tw/articles") 立刻開始闢謠
 
 script.
   var randomCharacters = [
@@ -19,5 +18,5 @@ script.
     {short: '家小孩', long: '孩子'},
   ];
   var chosenCharacter = randomCharacters[Math.floor(Math.random()*randomCharacters.length)];
-  document.getElementById('short-name').innerHTML = chosenCharacter.short;
-  document.getElementById('long-name').innerHTML = chosenCharacter.long;
+  document.getElementById('short-name').textContent = chosenCharacter.short;
+  document.getElementById('long-name').textContent = chosenCharacter.long;

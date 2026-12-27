@@ -1,12 +1,8 @@
 //- module
-nav.navbar.navbar-expand-lg.navbar-dark.fixed-top
-  a.navbar-brand(href="/") Cofacts
-  button.navbar-toggler(type="button",data-toggle="collapse",data-target="#navbarSupportedContent")
-    span.navbar-toggler-icon
-  .collapse.navbar-collapse
-    ul.navbar-nav.ml-auto
-      li.nav-item.active: a.nav-link(href="/articles") 謠言資料庫
-      li.nav-item.active: a.nav-link(href="/replies") 回應列表
-      li.nav-item.active: a.nav-link(href="https://www.facebook.com/groups/cofacts/permalink/1959641497601003/") Facebook
-      li.nav-item.active: a.nav-link(href="https://beta.hackfoldr.org/cofacts") Hackfoldr
-
+nav.nav(aria-label="主選單")
+  a.nav-brand(href="https://cofacts.tw") Cofacts
+  ul.nav-links
+    li: a(href="https://cofacts.tw/articles") 謠言資料庫
+    li: a(href="https://cofacts.tw/replies") 回應列表
+    li: a(href="https://www.facebook.com/groups/cofacts/") Facebook
+    li: a(href="index-en.html" lang="en" hreflang="en") English
